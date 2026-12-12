@@ -725,6 +725,7 @@ export default defineConfig(({ mode }) => {
       }
     },
     test: {
+      setupFiles: ['./tests/vitest-setup.ts'],
       exclude: [
         'node_modules/**',
         'dist/**',
